@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+/* ---------- Paleta "Dos mundos" ---------- */
+:root {
+  --bg: #16130f;
+  --surface: #221c18;
+  --line: #3a312a;
+  --text: #f3f0ef;
+  --muted: #cdccca;
+  --accent-3d: #c19b7a;
+  --accent-3d-deep: #a88771;
+  --accent-build: #5b9bc4;
+
+  /* El acento activo cambia según el mundo (lo controla WorldSync) */
+  --accent: var(--accent-3d);
+}
+
+:root[data-world="build"] {
+  --accent: var(--accent-build);
+}
+
+/* Tokens disponibles como utilidades de Tailwind: bg-bg, text-accent, font-display... */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-3d: var(--accent-3d);
+  --color-accent-build: var(--accent-build);
+
+  --font-display: "Space Grotesk Variable", system-ui, sans-serif;
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+}
+
+/* Registrar --accent como color permite animar el cambio entre mundos */
+@property --accent {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #c19b7a;
+}
+
+html {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  transition: --accent 600ms ease;
+}
+
+body {
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+/* Fondo técnico de grilla, solo en el mundo build */
+:root[data-world="build"] body {
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--line) 45%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--line) 45%, transparent) 1px, transparent 1px);
+  background-size: 48px 48px;
+  background-attachment: fixed;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--bg);
+}

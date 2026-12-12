@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "title": "Santiago Fonseca — 3D, web and automation",
+    "description": "Portfolio of Santiago Fonseca: 3D product commercials with QAD Studios, web development and automation."
+  },
+  "nav": {
+    "3d": "3D · QAD",
+    "build": "Web & Automation",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "cv": "CV"
+  },
+  "home": {
+    "eyebrow": "Santiago Fonseca · Cali, Colombia",
+    "title": "I make products move and systems work.",
+    "lead": "3D product commercials through QAD Studios, plus websites and automations that save time.",
+    "world3d": "3D product commercials",
+    "worldBuild": "Web & automation",
+    "enter": "Enter",
+    "featured": "Selected work"
+  },
+  "world3d": {
+    "eyebrow": "QAD Studios",
+    "title": "Your product, in motion.",
+    "lead": "Modeling, rendering and 3D animation for small brands and startups."
+  },
+  "worldBuild": {
+    "eyebrow": "Web & Automation",
+    "title": "Systems that do the boring part.",
+    "lead": "Websites and automated workflows with React, Node.js and n8n.",
+    "lab": "Lab · build log"
+  },
+  "project": {
+    "inProgress": "In progress",
+    "tools": "Tools",
+    "back": "Back",
+    "role": "My role",
+    "gallery": "Renders",
+    "close": "Close",
+    "prev": "Previous",
+    "next": "Next",
+    "personalNote": "Personal concept project. Not commissioned by or affiliated with the brand; trademarks belong to their owners.",
+    "pages": "Pages",
+    "pagesHint": "Hover to scroll through each page; click to open it full size.",
+    "pagesDraft": "These are the Figma design screens; texts and photos are placeholders.",
+    "galleryWeb": "Design system",
+    "link": {
+      "live": "Live site",
+      "repo": "Code",
+      "behance": "View on Behance",
+      "instagram": "Instagram"
+    },
+    "compare": "From wireframe to final screen",
+    "compareHint": "Pick a screen and drag the handle to compare the wireframe with the final design.",
+    "wireframe": "Wireframe",
+    "finalUi": "Final UI",
+    "compareSlider": "Compare wireframe and final design",
+    "flow": "User flow",
+    "flowHint": "Every screen in order, from first launch to the profile. Scroll sideways to see the whole journey.",
+    "code": "Under the hood",
+    "codeHint": "Key pieces of how the app works.",
+    "codeDraft": "Sample code",
+    "copy": "Copy",
+    "copied": "Copied"
+  },
+  "services": {
+    "title": "Services",
+    "lead": "Besides full-time work, I take on freelance and remote projects in two areas: 3D for products, and web and automation.",
+    "eyebrow": "Freelance",
+    "buildLabel": "Web & automation",
+    "process": "How I work",
+    "ctaTitle": "Have a project in mind?",
+    "ctaText": "Tell me what you need and I’ll get back to you with a proposal.",
+    "cta": "Let’s talk about your project"
+  },
+  "about": {
+    "title": "About",
+    "cv": "Download CV",
+    "eyebrow": "About me",
+    "headline": "Multimedia engineer working between 3D and code.",
+    "contactCta": "Get in touch",
+    "experience": "Experience",
+    "skills": "Skills",
+    "education": "Education",
+    "languages": "Languages"
+  },
+  "contact": {
+    "title": "Let's talk",
+    "lead": "Job opportunities, freelance projects or just a question: write to me and I’ll reply as soon as I can.",
+    "eyebrow": "Contact",
+    "email": "Email",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "type": "What is it about?",
+      "message": "Message",
+      "send": "Send message",
+      "sending": "Sending…",
+      "sent": "Message sent. I’ll get back to you soon.",
+      "error": "It couldn’t be sent. Write to me directly at",
+      "required": "Fill in this field.",
+      "invalidEmail": "Enter a valid email.",
+      "types": {
+        "job": "Job offer",
+        "3d": "3D project",
+        "web": "Website",
+        "automation": "Automation",
+        "other": "Other"
+      }
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}

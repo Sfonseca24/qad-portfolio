@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "title": "Santiago Fonseca — 3D, web y automatización",
+    "description": "Portafolio de Santiago Fonseca: comerciales 3D de producto con QAD Studios, desarrollo web y automatización."
+  },
+  "nav": {
+    "3d": "3D · QAD",
+    "build": "Web y automatización",
+    "services": "Servicios",
+    "about": "Sobre mí",
+    "contact": "Contacto",
+    "cv": "CV"
+  },
+  "home": {
+    "eyebrow": "Santiago Fonseca · Cali, Colombia",
+    "title": "Hago que los productos se muevan y que los sistemas funcionen.",
+    "lead": "Comerciales 3D de producto con QAD Studios, y sitios web y automatizaciones que ahorran tiempo.",
+    "world3d": "Comerciales 3D de producto",
+    "worldBuild": "Web y automatización",
+    "enter": "Entrar",
+    "featured": "Trabajo seleccionado"
+  },
+  "world3d": {
+    "eyebrow": "QAD Studios",
+    "title": "Tu producto, en movimiento.",
+    "lead": "Modelado, render y animación 3D para pequeñas marcas y startups."
+  },
+  "worldBuild": {
+    "eyebrow": "Web y automatización",
+    "title": "Sistemas que hacen la parte aburrida.",
+    "lead": "Sitios web y flujos automatizados con React, Node.js y n8n.",
+    "lab": "Lab · build log"
+  },
+  "project": {
+    "inProgress": "En progreso",
+    "tools": "Herramientas",
+    "back": "Volver",
+    "role": "Mi rol",
+    "gallery": "Renders",
+    "close": "Cerrar",
+    "prev": "Anterior",
+    "next": "Siguiente",
+    "personalNote": "Proyecto personal de concepto. No fue encargado por la marca ni está afiliado a ella; las marcas pertenecen a sus dueños.",
+    "pages": "Páginas",
+    "pagesHint": "Pasa el cursor para recorrer cada página; haz clic para verla completa.",
+    "pagesDraft": "Son las pantallas del diseño en Figma; los textos y las fotos son de referencia.",
+    "galleryWeb": "Sistema de diseño",
+    "link": {
+      "live": "Sitio en vivo",
+      "repo": "Código",
+      "behance": "Ver en Behance",
+      "instagram": "Instagram"
+    },
+    "compare": "Del wireframe a la pantalla final",
+    "compareHint": "Elige una pantalla y arrastra el control para comparar el wireframe con el diseño final.",
+    "wireframe": "Wireframe",
+    "finalUi": "UI final",
+    "compareSlider": "Comparar wireframe y diseño final",
+    "flow": "Flujo de usuario",
+    "flowHint": "Todas las pantallas en orden, desde que se abre la app hasta el perfil. Desplázate de lado para ver el recorrido completo.",
+    "code": "Cómo funciona por dentro",
+    "codeHint": "Las piezas clave de cómo funciona la app.",
+    "codeDraft": "Código de ejemplo",
+    "copy": "Copiar",
+    "copied": "Copiado"
+  },
+  "services": {
+    "title": "Servicios",
+    "lead": "Además del trabajo de tiempo completo, tomo proyectos freelance y remotos en dos áreas: 3D para productos, y web y automatización.",
+    "eyebrow": "Freelance",
+    "buildLabel": "Web y automatización",
+    "process": "Cómo trabajo",
+    "ctaTitle": "¿Tienes un proyecto en mente?",
+    "ctaText": "Cuéntame qué necesitas y te respondo con una propuesta.",
+    "cta": "Hablemos de tu proyecto"
+  },
+  "about": {
+    "title": "Sobre mí",
+    "cv": "Descargar CV",
+    "eyebrow": "Sobre mí",
+    "headline": "Ingeniero multimedia entre el 3D y el código.",
+    "contactCta": "Escríbeme",
+    "experience": "Experiencia",
+    "skills": "Habilidades",
+    "education": "Formación",
+    "languages": "Idiomas"
+  },
+  "contact": {
+    "title": "Hablemos",
+    "lead": "Ofertas de empleo, proyectos freelance o una pregunta: escríbeme y te respondo lo antes posible.",
+    "eyebrow": "Contacto",
+    "email": "Correo",
+    "form": {
+      "name": "Nombre",
+      "email": "Correo",
+      "type": "¿Sobre qué es?",
+      "message": "Mensaje",
+      "send": "Enviar mensaje",
+      "sending": "Enviando…",
+      "sent": "Mensaje enviado. Te respondo pronto.",
+      "error": "No se pudo enviar. Escríbeme directamente a",
+      "required": "Completa este campo.",
+      "invalidEmail": "Escribe un correo válido.",
+      "types": {
+        "job": "Oferta de empleo",
+        "3d": "Proyecto 3D",
+        "web": "Sitio web",
+        "automation": "Automatización",
+        "other": "Otro"
+      }
+    }
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados."
+  }
+}
